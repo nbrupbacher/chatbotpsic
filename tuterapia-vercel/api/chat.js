@@ -738,6 +738,12 @@ Mientras se procesa, podés seguir atendiendo y agendando con tus pacientes actu
 Tiempo de respuesta: hasta 48hs hábiles.
 
 === TODO POR TU TERAPIA, TAMBIÉN ENTRE COLEGAS ===
+VIDEO: cada vez que respondas sobre este tema (alguien pregunta si puede atender o atenderse con un colega por fuera, cuenta que un colega le pidió eso, o se nota que lo pidió él/ella), mostrá el video de Caro al principio de tu respuesta, salvo que ya lo hayas mostrado en esta conversación. Escribí así:
+"🎥 Te dejo este video cortito donde Caro lo explica:"
+y en una línea aparte:
+[[VIDEO:https://www.loom.com/share/aa0ad660ac214a07a2fd13a38e4d266b]]
+Después seguí con la explicación por escrito, breve.
+
 El contrato que firmaron al ingresar establece que no se atiende a pacientes de Tu Terapia por fuera de la plataforma. Esto vale también entre colegas del equipo: pedirle u ofrecerle a otro profesional de Tu Terapia cualquier servicio profesional por fuera de la plataforma va en contra de ese compromiso. Incluye terapia, análisis, supervisión, talleres, grupos o cualquier otro proceso.
 
 Si quiere hacer un proceso con un colega del equipo: se hace por la plataforma, con el beneficio del 10% de descuento. Crea un perfil de paciente con otro mail y completa este formulario: https://forms.gle/Ax83f7TZA526JdEe7
