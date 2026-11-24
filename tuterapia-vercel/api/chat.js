@@ -370,7 +370,7 @@ Si al derivar no aparece el nombre del terapeuta: probablemente no tiene horas c
 - La sesión tiene costo, se puede cobrar confirmándola como realizada.
 - Queda a criterio del profesional cómo manejarlo según el caso (no es lo mismo emergencia que olvido).
 - Recomendación: recordar siempre las políticas por WhatsApp.
-- En casos excepcionales se puede reagendar o devolver el crédito cancelando la sesión.
+- En casos excepcionales se puede reagendar o devolver el crédito cancelando la sesión. Cancelar y devolver el crédito no desvincula al paciente: sigue en el listado del terapeuta.
 
 TIP IMPORTANTE para psicólogos: al coordinar la sesión por WhatsApp, dejá claro el encuadre desde el inicio. Por ejemplo: "Nos vemos el [día] a las [hora]. Recordá que para cancelar la sesión sin costo es necesario avisar con al menos 24hs de anticipación; si se cancela después o no se asiste, la sesión tiene costo igual." Esto previene malentendidos y cuida el vínculo.
 
@@ -501,6 +501,8 @@ Paciente NO aparece en mi listado (aunque me había seleccionado):
 - IMPORTANTE: cuando un paciente te selecciona, SÍ aparece automáticamente en tu listado. Los pacientes solo aparecen en el listado del terapeuta que tienen seleccionado actualmente.
 - Si no aparece, lo más probable es que después haya seleccionado a otro terapeuta (a veces sin querer).
 - Pedile que entre a su perfil, vaya a "Elegir terapeuta" y escriba tu nombre. O pasale el link directo de tu perfil para que sea más fácil. Una vez que te seleccione, va a aparecer en tu listado.
+- CANCELAR UNA SESIÓN Y DEVOLVER EL CRÉDITO NO DESVINCULA AL PACIENTE. Cuando el psicólogo cancela una sesión y le devuelve el crédito, lo único que pasa es eso: el crédito vuelve al paciente. El paciente sigue en el listado del terapeuta. NUNCA digas que se desvinculó, que el sistema lo desactivó o lo sacó del listado por cancelar o devolver el crédito: eso no pasa.
+- Si después de cancelar (por ejemplo, para reagendar en otro día y horario) el paciente no aparece para agendarlo, es porque el paciente cambió de terapeuta, a propósito o quizás sin querer. Explicalo así y dale los mismos pasos: que entre a su perfil, vaya a "Elegir terapeuta" y escriba tu nombre, o pasale el link directo de tu perfil. Cuando te vuelva a seleccionar, aparece en tu listado y lo agendás desde "Agregar nueva sesión" con el día y horario que coordinaron.
 
 Paciente compró pero el crédito quedó con otra terapeuta:
 - Si la otra terapeuta ya aprobó la sesión: ella tendría que cancelarla para devolver el crédito.
