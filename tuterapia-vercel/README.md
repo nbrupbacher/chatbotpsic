@@ -57,9 +57,7 @@ tuterapia-vercel/
 
 1. Vercel te da una URL tipo `https://asistente-tuterapia.vercel.app`
 2. Abrir esa URL
-3. Login con las credenciales:
-   - **Equipo psicólogos:** `equipotuterapia` / `tute2026`
-   - **Admin:** `admin` / `tuterapia2026`
+3. Login con las credenciales del equipo (no se escriben acá: las tiene Nico)
 4. Probar enviando una pregunta
 
 ### 6. Compartir con el equipo
@@ -70,14 +68,8 @@ Una vez que esté funcionando, compartir la URL + credenciales en los grupos de 
 
 ### Actualizar credenciales
 
-Editar `public/index.html`, buscar la constante `CREDENTIALS` (cerca del inicio del script):
-
-```javascript
-const CREDENTIALS = [
-  { user: 'equipotuterapia', pass: 'tute2026' },
-  { user: 'admin', pass: 'tuterapia2026' }
-];
-```
+Las credenciales las administra Nico. No escribirlas en este README ni en el
+código: el repositorio puede ser público.
 
 Hacer push a GitHub y Vercel deployea automáticamente.
 
