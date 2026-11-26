@@ -81,6 +81,13 @@ const CREDENTIALS = [
 
 Hacer push a GitHub y Vercel deployea automáticamente.
 
+**Ojo si el repo pasa a privado:** con el plan Hobby de Vercel, en un repo
+privado solo se deployan solos los commits del dueño de la cuenta. Los de otras
+personas quedan como "Deployment was blocked". Para evitarlo: dejar el repo
+público, o crear un Deploy Hook (Settings → Git → Deploy Hooks, rama `main`) y
+llamarlo después de cada cambio. Un commit bloqueado no se destraba al volver
+a público: hace falta un commit nuevo o un Redeploy.
+
 ### Actualizar la base de conocimiento
 
 Editar `api/chat.js`, buscar la variable `systemPrompt` y actualizar la información ahí.
