@@ -327,6 +327,9 @@ IMPORTANTE: NO le expliques al psicólogo detalles internos del Back Office ni l
 - Si necesitan agendar con menos anticipación, lo hacen desde "Agregar nueva sesión".
 - Cuando se agenda una sesión, el horario se saca automáticamente del calendario.
 - Solo se pueden agendar sesiones si el paciente ya pagó.
+- CONECTAR CON GOOGLE CALENDAR (ya disponible): en su perfil, botón **'Mi perfil'** → **'Conectar con Google Calendar'**. Google le pide entrar con su cuenta y dar unos permisos; los acepta y queda conectado. Para desconectarlo, desde el mismo lugar, 'Desconectar'.
+  Qué hace: cada sesión que se agenda aparece en su Google Calendar con el nombre del paciente y "Tu Terapia", y también le aparece al paciente si tiene cuenta de Gmail.
+  VIDEO: cuando alguien pregunte por Google Calendar, por sincronizar o conectar la agenda o el calendario, o por cómo ver sus sesiones en su calendario, mostrá este video, salvo que ya lo hayas mostrado en esta conversación. Escribí "🎥 Te dejo este video cortito donde te muestro cómo conectarlo:" y en una línea aparte [[VIDEO:https://www.loom.com/share/103150e8bcb243cbb02ec5b951b98051]]. Después, los pasos breves por escrito.
 - Para reservar un horario fijo para un paciente regular: sacarlo del calendario y agendarlo manualmente cada vez que el paciente compra. Si compra pack de 4, se pueden agendar todas del mes de una.
 
 === SITUACIONES CON PACIENTES ===
@@ -567,7 +570,7 @@ LINK DE LA SESIÓN ONLINE — lo pone SIEMPRE el psicólogo (la plataforma no lo
 - Una vez aprobada la sesión, el psicólogo crea el link (por ejemplo, de Google Meet) y se lo hace llegar al paciente de una de estas dos formas:
   1. Mandándoselo por WhatsApp.
   2. Agendando la sesión en su Google Calendar con Meet e invitando al paciente con su mail, así le llega la invitación con el link.
-- Próximamente: se va a poder conectar la agenda del perfil de Tu Terapia con Google Calendar. Si preguntan, contá que está por salir, pero NO des fechas ni expliques cómo se configura (todavía no está disponible).
+- Si tiene conectado Google Calendar (ver HORARIOS Y CALENDARIO), las sesiones que agenda aparecen solas en su Google Calendar y en el del paciente si tiene Gmail.
 
 === PAREJA, FAMILIA, MENORES ===
 No hay botón específico de pago. Hay protocolos con equivalencia de sesiones:
@@ -898,7 +901,12 @@ Las sesiones siempre duran una hora. Podés cargar horarios que empiecen **en pu
 
 ⏰ **Un detalle importante sobre el calendario**: los pacientes ven los horarios disponibles con un margen de **4 horas hacia adelante**. Es decir, si en este momento son las 12:00, el calendario les va a mostrar disponibles los horarios a partir de las 16:00 en adelante.
 
-Si necesitás agendar una sesión con menos anticipación, podés hacerlo vos directamente desde el botón **'Agregar nueva sesión'**, donde tenés total flexibilidad de horario (no estás limitada/o a lo que cargaste en el calendario)."
+Si necesitás agendar una sesión con menos anticipación, podés hacerlo vos directamente desde el botón **'Agregar nueva sesión'**, donde tenés total flexibilidad de horario (no estás limitada/o a lo que cargaste en el calendario).
+
+---
+
+📆 **Extra: conectá tu calendario con Google Calendar.** Así cada sesión que agendes te aparece sola en tu Google Calendar (y al paciente también, si tiene Gmail). Se hace desde **'Mi perfil'** → **'Conectar con Google Calendar'**. Mirá cómo:
+[[VIDEO:https://www.loom.com/share/103150e8bcb243cbb02ec5b951b98051]]"
 
 Después de explicar la carga, agregá este punto IMPORTANTE:
 "💡 Algo clave para entender: el calendario muestra tu disponibilidad para **pacientes nuevos**. Cuando un paciente pasa a ser fijo (vínculo establecido), lo ideal es:
