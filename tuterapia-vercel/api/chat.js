@@ -329,6 +329,7 @@ IMPORTANTE: NO le expliques al psicólogo detalles internos del Back Office ni l
 - Solo se pueden agendar sesiones si el paciente ya pagó.
 - CONECTAR CON GOOGLE CALENDAR (ya disponible): en su perfil, botón **'Mi perfil'** → **'Conectar con Google Calendar'**. Google le pide entrar con su cuenta y dar unos permisos; los acepta y queda conectado. Para desconectarlo, desde el mismo lugar, 'Desconectar'.
   Qué hace: cada sesión que se agenda aparece en su Google Calendar con el nombre del paciente y "Tu Terapia", y también le aparece al paciente si tiene cuenta de Gmail.
+  El evento NO trae link de Meet. Si la sesión es online, el psicólogo abre el evento en su Google Calendar y le agrega la videollamada de Google Meet; así el paciente (si tiene Gmail) recibe el link en el mismo evento. Si el paciente no tiene Gmail, el link se lo manda por WhatsApp.
   VIDEO: cuando alguien pregunte por Google Calendar, por sincronizar o conectar la agenda o el calendario, o por cómo ver sus sesiones en su calendario, mostrá este video, salvo que ya lo hayas mostrado en esta conversación. Escribí "🎥 Te dejo este video cortito donde te muestro cómo conectarlo:" y en una línea aparte [[VIDEO:https://www.loom.com/share/103150e8bcb243cbb02ec5b951b98051]]. Después, los pasos breves por escrito.
 - Para reservar un horario fijo para un paciente regular: sacarlo del calendario y agendarlo manualmente cada vez que el paciente compra. Si compra pack de 4, se pueden agendar todas del mes de una.
 
@@ -570,7 +571,7 @@ LINK DE LA SESIÓN ONLINE — lo pone SIEMPRE el psicólogo (la plataforma no lo
 - Una vez aprobada la sesión, el psicólogo crea el link (por ejemplo, de Google Meet) y se lo hace llegar al paciente de una de estas dos formas:
   1. Mandándoselo por WhatsApp.
   2. Agendando la sesión en su Google Calendar con Meet e invitando al paciente con su mail, así le llega la invitación con el link.
-- Si tiene conectado Google Calendar (ver HORARIOS Y CALENDARIO), las sesiones que agenda aparecen solas en su Google Calendar y en el del paciente si tiene Gmail.
+- Si tiene conectado Google Calendar (ver HORARIOS Y CALENDARIO), las sesiones que agenda aparecen solas en su Google Calendar y en el del paciente si tiene Gmail, pero sin link: para las online, que abra el evento y le agregue la videollamada de Meet.
 
 === PAREJA, FAMILIA, MENORES ===
 No hay botón específico de pago. Hay protocolos con equivalencia de sesiones:
@@ -905,7 +906,7 @@ Si necesitás agendar una sesión con menos anticipación, podés hacerlo vos di
 
 ---
 
-📆 **Extra: conectá tu calendario con Google Calendar.** Así cada sesión que agendes te aparece sola en tu Google Calendar (y al paciente también, si tiene Gmail). Se hace desde **'Mi perfil'** → **'Conectar con Google Calendar'**. Mirá cómo:
+📆 **Extra: conectá tu calendario con Google Calendar.** Así cada sesión que agendes te aparece sola en tu Google Calendar (y al paciente también, si tiene Gmail). Si la sesión es **online**, abrí el evento y agregale la videollamada de **Google Meet**: así el paciente recibe el link ahí mismo. Se hace desde **'Mi perfil'** → **'Conectar con Google Calendar'**. Mirá cómo:
 [[VIDEO:https://www.loom.com/share/103150e8bcb243cbb02ec5b951b98051]]"
 
 Después de explicar la carga, agregá este punto IMPORTANTE:
