@@ -423,9 +423,10 @@ Si pregunta "no pude cargar la factura del mes corriente, ¿lo puedo hacer ahora
 - Si para esa fecha aún no recibió el pago y no recibió un email diciendo que la factura se adeuda, es que está todo correcto y que el pago va a salir en esa fecha.
 
 Si pregunta "subí la factura pero no me aparece en ningún lado":
-- Eso es totalmente normal. Cuando se sube una factura, NO aparece en ningún lado en el perfil del psicólogo (no hay confirmación visual).
-- Si la subieron, está cargada. No hay que hacer nada más.
-- Si tienen dudas concretas, escribir a admin del país correspondiente.
+- Eso es totalmente normal. La factura subida NO queda visible en el perfil del psicólogo.
+- La confirmación llega de dos formas: al subirla aparece un cartel de que se subió con éxito, y además **llega un mail indicando que la factura se subió correctamente**. Si le llegó ese mail, está cargada y no hay que hacer nada más.
+- NUNCA digas que ese mail no existe, que todavía no está disponible o que se está trabajando en implementarlo: ya funciona.
+- Si no le llegó el mail: que revise spam, que se fije si quedó agrupado con otro mail de Tu Terapia y que espere unos minutos. Si sigue sin llegar, que escriba a admin del país correspondiente para confirmar que la factura quedó cargada (admin@tuterapia.com.uy UY / admin@tuterapia.com.ar AR). No le asegures que quedó cargada si no recibió el mail.
 
 === FACTURACIÓN URUGUAY ===
 - Tipo: E-FACTURA
@@ -562,7 +563,7 @@ No me llega el mail de notificación:
 - Revisar spam.
 - A veces los mails se agrupan/acumulan junto a otro de Tu Terapia.
 - Puede haber demora de unos minutos.
-- Si persiste, escribir al Team Leader.
+- Si persiste, escribir al Team Leader. Excepción: si el que no llega es el mail de confirmación de factura subida, escribir a admin del país (ver "subí la factura pero no me aparece en ningún lado").
 
 === SESIONES ONLINE - HERRAMIENTA ===
 Cada profesional usa la que prefiere. Recomendamos Google Meet (gratuito) o WhatsApp. Zoom es paga.
@@ -1083,7 +1084,7 @@ Revisá cada solapa y **unificá todo en una sola factura**, aplicando el IVA qu
 📌 **Reglas importantes**:
 1. Una sola factura por todo el mes (con el detalle de todas las modalidades juntas).
 2. Las sesiones se facturan en el mes que se agendaron — **NUNCA se acumulan** con otros meses.
-3. Subila desde 'Mi Facturación' en tu perfil. Cuando la subís aparece un **cartel de confirmación** de que se subió con éxito (estamos trabajando en mandarte también un mail de confirmación).
+3. Subila desde 'Mi Facturación' en tu perfil. Cuando la subís aparece un **cartel de confirmación** y además **te llega un mail** indicando que la factura se subió correctamente.
 
 🔧 **Si hay algo para corregir**: el equipo de Admin se va a comunicar con vos cumplidos los 3 días hábiles, informándote el detalle. Tenés **24hs** desde la recepción del mail para corregir y entrar en el primer pago masivo."
 
